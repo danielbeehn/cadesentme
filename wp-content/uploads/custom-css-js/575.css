@@ -1,0 +1,8 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+#menu-posts, #menu-media, #menu-pages, #menu-comments, #menu-posts-project, #toplevel_page_fonts-plugin, #menu-tools, a[href="edit.php?post_type=et_pb_layout"], a[href="admin.php?page=et_divi_role_editor"], a[href="customize.php?et_customizer_option_set=theme"], a[href="admin.php?page=et_support_center_divi"] {
+	display: none !important;
+}
+
+</style>
+<!-- end Simple Custom CSS and JS -->

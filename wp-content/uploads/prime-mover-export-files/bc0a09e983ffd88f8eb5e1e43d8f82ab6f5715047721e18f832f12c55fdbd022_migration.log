@@ -1,0 +1,753 @@
+2025-11-24 19:46:03 => Logged import event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteImportId method: Deleted import ID:  f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:03 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteExportId method: Deleted export ID:  f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:03 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteExportResultId method: Deleted export result ID: f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:03 => Logged import event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteImportResultId method: Deleted import result ID:  import_f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:03 => Logged import event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteDownloadResultId method: Deleted download result ID: download_f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:03 => Logged import event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteDownloadSizeId method: Deleted download size ID: download_size_f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:03 => Logged import event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteDownloadTmpFileId method: Deleted download tmp file ID: download_tmp_path_f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:03 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteUploadDropBoxSize method: Deleted dropbox upload size ID: dropboxupload_size_f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:03 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteUploadGdriveSize method: Deleted GDrive upload size ID: gdriveupload_size_f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:03 => Logged import event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, boot);
+2025-11-24 19:46:03 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Tracker count: 1 BOOT-UP EVENT -DIFF MODE: 
+2025-11-24 19:46:03 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Local server: 1
+2025-11-24 19:46:03 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:03 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:03 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:03 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\compatibility\PrimeMoverCleanUp::maybeCleanUpFallBackUserMeta method: CLEANING UP FALLBACK USER META ON prime_mover_before_doing_export ACTION HOOK USING user ID: 1.
+2025-11-24 19:46:03 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\compatibility\PrimeMoverCleanUp::maybeCleanUpFallBackUserMeta method: Array
+(
+    [prime_mover_excluded_settings_db] => 
+    [prime_mover_user_enc_key_settings] => 
+    [prime_mover_current_settings] => 
+    [prime_mover_current_gearbox_packages] => 
+)
+
+2025-11-24 19:46:03 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Starting export);
+2025-11-24 19:46:03 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Creating temp folder);
+2025-11-24 19:46:03 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemFunctions::createTempfolderForThisSiteExport method: PEAK MEMORY USAGE : 4.3926696777344 MiB
+2025-11-24 19:46:04 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:04 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:04 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:04 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Getting third party hooks..);
+2025-11-24 19:46:06 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:06 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:06 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:06 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Dumping database);
+2025-11-24 19:46:06 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverLockUtilities::writeLockUsers method: DB LOCK: LOCKING event update to the lock file:
+2025-11-24 19:46:06 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverLockUtilities::writeLockUsers method: Array
+(
+    [0] => 97152ffe30eca514b0fd7a487ef2519ec0629f8e33b4de083eeb7100777e7446
+)
+
+2025-11-24 19:46:06 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverComponentAuxiliary::backupControlPanelSettings method: DB LOCK: Moving settings from options to user meta using prime_mover_current_settings meta key to LOCK this in prime_mover_before_db_dump_export hook using user ID: 1.
+2025-11-24 19:46:06 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverComponentAuxiliary::backupGearBoxPackages method: DB LOCK: Moving settings from options to user meta using prime_mover_current_gearbox_packages meta key to LOCK this in prime_mover_before_db_dump_export hook.
+2025-11-24 19:46:06 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverComponentAuxiliary::backupOptionRelatedSettings method: DB LOCK: Moving settings from options to user meta using prime_mover_user_enc_key_settings meta key to LOCK this in prime_mover_before_db_dump_export hook using user ID: 1.
+2025-11-24 19:46:06 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverComponentAuxiliary::backupExcludedOptions method: DB LOCK: Moving settings from options to user meta using prime_mover_excluded_settings_db meta key to LOCK this in prime_mover_before_db_dump_export hook using user ID: 1.
+2025-11-24 19:46:06 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\compatibility\PrimeMoverMultilingualCompat::initializeCharSetParameters method: Logging initialized charsets and collate before MySQLdump: 
+2025-11-24 19:46:06 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\compatibility\PrimeMoverMultilingualCompat::initializeCharSetParameters method: Array
+(
+    [target_charset] => utf8mb4
+    [charset_same] => 1
+    [source_collate] => utf8mb4_unicode_520_ci
+    [sourcecollate_equivalence] => Array
+        (
+        )
+
+    [sourcecharset_masterlists] => Array
+        (
+        )
+
+)
+
+2025-11-24 19:46:06 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverExporter::dumpDbForExport method: Starting MySQLdump using PHP
+2025-11-24 19:46:10 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverExporter::executeDumpUsingPHP method: mysql:host=localhost;port=10005;dbname=local
+2025-11-24 19:46:10 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverExporter::executeDumpUsingPHP method: PHPDump Batch Size: 250
+2025-11-24 19:46:10 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverExporter::triggerMySQLDumpPHP method: MySQLdump settings: 
+2025-11-24 19:46:10 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverExporter::triggerMySQLDumpPHP method: Array
+(
+    [include-tables] => Array
+        (
+            [0] => wp_commentmeta
+        )
+
+    [exclude-tables] => Array
+        (
+        )
+
+    [compress] => None
+    [init_commands] => Array
+        (
+        )
+
+    [no-data] => Array
+        (
+        )
+
+    [reset-auto-increment] => 
+    [add-drop-database] => 
+    [add-drop-table] => 1
+    [add-drop-trigger] => 1
+    [add-locks] => 1
+    [complete-insert] => 
+    [databases] => 
+    [default-character-set] => utf8mb4
+    [disable-keys] => 1
+    [extended-insert] => 1
+    [events] => 
+    [hex-blob] => 
+    [insert-ignore] => 
+    [no-autocommit] => 
+    [no-create-info] => 
+    [lock-tables] => 1
+    [routines] => 
+    [single-transaction] => 1
+    [skip-triggers] => 
+    [skip-tz-utc] => 
+    [skip-comments] => 
+    [skip-dump-date] => 
+    [skip-definer] => 
+    [where] => 
+)
+
+2025-11-24 19:46:10 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverExporter::triggerMySQLDumpPHP method: PDO settings: 
+2025-11-24 19:46:10 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverExporter::triggerMySQLDumpPHP method: Array
+(
+)
+
+2025-11-24 19:46:10 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverLockUtilities::writeLockUsers method: DB LOCK: UNLOCKING event update to the lock file:
+2025-11-24 19:46:10 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverLockUtilities::writeLockUsers method: Array
+(
+)
+
+2025-11-24 19:46:10 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverComponentAuxiliary::restoreGearBoxPackages method: DB LOCK: Not being able to move setting prime_mover_current_gearbox_packages from user meta to options in prime_mover_after_db_dump_export hook using user ID: 1 because the packages is not an array or is empty.
+2025-11-24 19:46:10 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverComponentAuxiliary::restoreOptionRelatedSettings method: DB LOCK: MOVED SETTINGS prime_mover_user_enc_key_settings from user meta to options in prime_mover_after_db_dump_export hook using user ID: 1.
+2025-11-24 19:46:10 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverComponentAuxiliary::restoreExcludedOptions method: DB LOCK: MOVED SETTINGS prime_mover_excluded_settings_db from user meta to options in prime_mover_after_db_dump_export hook using user ID: 1.
+2025-11-24 19:46:10 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverComponentAuxiliary::restoreControlPanelSettings method: DB LOCK: Not being able to move setting prime_mover_current_settings from user meta to options in prime_mover_after_db_dump_export hook using user ID: 1 because the current setting is empty.
+2025-11-24 19:46:10 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemFunctions::dumpDbForExport method: PEAK MEMORY USAGE : 8.0488739013672 MiB
+2025-11-24 19:46:10 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: common_progress_processor: Validation success
+2025-11-24 19:46:10 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Tracker count: 2
+2025-11-24 19:46:10 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Tracker progress non-cached request
+2025-11-24 19:46:10 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: getSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5) = Dumping database
+2025-11-24 19:46:10 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Getting latest progress: Dumping database with process id: f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:11 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:11 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:11 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:11 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Archiving database..0B bytes done.);
+2025-11-24 19:46:11 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemFunctions::zipDbDump method: PEAK MEMORY USAGE : 4.1087951660156 MiB
+2025-11-24 19:46:13 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:13 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:13 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:13 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Generating export files list..);
+2025-11-24 19:46:13 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverSystemUtilities::excludeCorePrimeMoverDirectoriesInMediaExportLists method: prime_mover_excluded_media_folders filter OUTPUT:
+2025-11-24 19:46:13 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverSystemUtilities::excludeCorePrimeMoverDirectoriesInMediaExportLists method: Array
+(
+    [0] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-export-files
+    [1] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-lock-files
+    [2] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-tmp-downloads
+)
+
+2025-11-24 19:46:13 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemFunctions::generateMediaFilesList method: PEAK MEMORY USAGE : 4.1084136962891 MiB
+2025-11-24 19:46:14 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:14 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:14 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:14 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Archiving media, starting.);
+2025-11-24 19:46:14 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\archiver\PrimeMoverArchiver::addDirectory method: End of file is reach for file list. Closing.
+2025-11-24 19:46:15 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemFunctions::copyMediaFiles method: PEAK MEMORY USAGE : 4.1120376586914 MiB
+2025-11-24 19:46:16 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:16 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:16 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:17 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:17 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:17 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:17 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: common_progress_processor: Validation success
+2025-11-24 19:46:17 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Tracker count: 3
+2025-11-24 19:46:17 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Tracker progress non-cached request
+2025-11-24 19:46:17 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: getSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5) = Archiving media, starting.
+2025-11-24 19:46:17 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Getting latest progress: Archiving media, starting. with process id: f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:18 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:18 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:18 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:18 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\compatibility\PrimeMoverCompatibility::primeMoverGenerateFootPrintKeys method: Footprint keys for validation :
+2025-11-24 19:46:18 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\compatibility\PrimeMoverCompatibility::primeMoverGenerateFootPrintKeys method: Array
+(
+    [0] => plugins
+    [1] => stylesheet
+    [2] => template
+    [3] => using_child_theme
+    [4] => footprint_blog_id
+    [5] => site_url
+    [6] => wp_root
+    [7] => db_prefix
+    [8] => scheme
+    [9] => upload_information_path
+    [10] => upload_information_url
+    [11] => prime_mover_plugin_version
+)
+
+2025-11-24 19:46:18 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\compatibility\PrimeMoverCompatibility::primeMoverGenerateFootprintConfiguration method: Custom log for site footprint data before check:
+2025-11-24 19:46:18 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\compatibility\PrimeMoverCompatibility::primeMoverGenerateFootprintConfiguration method: Array
+(
+    [plugins] => Array
+        (
+            [prime-mover/prime-mover.php] => 2.1.1
+            [custom-css-js/custom-css-js.php] => 3.51.1
+            [olympus-google-fonts/olympus-google-fonts.php] => 3.9.9
+        )
+
+    [stylesheet] => Array
+        (
+            [Divi] => 4.27.4
+        )
+
+    [template] => Array
+        (
+            [Divi] => 4.27.4
+        )
+
+    [using_child_theme] => no
+    [footprint_blog_id] => 1
+    [site_url] => cade-sent-me.local
+    [wp_root] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/
+    [db_prefix] => tgrx6tv_
+    [scheme] => http://
+    [upload_information_path] => F:\Design Files\WordPress Sites\Cade Sent Me\app\public/wp-content/uploads
+    [upload_information_url] => http://cade-sent-me.local/wp-content/uploads
+    [prime_mover_plugin_version] => 2.1.1
+)
+
+2025-11-24 19:46:18 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\compatibility\PrimeMoverCompatibility::primeMoverGenerateFootprintConfiguration method: Footprint data validity is: 1
+2025-11-24 19:46:18 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\compatibility\PrimeMoverCompatibility::primeMoverGenerateFootprintConfiguration method: Custom log for site footprint data after check:
+2025-11-24 19:46:18 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\compatibility\PrimeMoverCompatibility::primeMoverGenerateFootprintConfiguration method: Array
+(
+    [plugins] => Array
+        (
+            [prime-mover/prime-mover.php] => 2.1.1
+            [custom-css-js/custom-css-js.php] => 3.51.1
+            [olympus-google-fonts/olympus-google-fonts.php] => 3.9.9
+        )
+
+    [stylesheet] => Array
+        (
+            [Divi] => 4.27.4
+        )
+
+    [template] => Array
+        (
+            [Divi] => 4.27.4
+        )
+
+    [using_child_theme] => no
+    [footprint_blog_id] => 1
+    [site_url] => cade-sent-me.local
+    [wp_root] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/
+    [db_prefix] => tgrx6tv_
+    [scheme] => http://
+    [upload_information_path] => F:\Design Files\WordPress Sites\Cade Sent Me\app\public/wp-content/uploads
+    [upload_information_url] => http://cade-sent-me.local/wp-content/uploads
+    [prime_mover_plugin_version] => 2.1.1
+)
+
+2025-11-24 19:46:18 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Generating config);
+2025-11-24 19:46:20 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:20 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:20 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:20 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Exporting user meta keys..);
+2025-11-24 19:46:20 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverExporter::generateUserMetaKeysToAdjust method: Array
+(
+    [multisite_export_options] => complete_export_mode
+    [prime_mover_export_targetid] => 1
+    [prime_mover_export_type] => single-site-export
+    [export_start_time] => 1764013563.7511
+    [prime_mover_is_super_db_user] => 1
+    [prime_mover_db_dump_size] => 250
+    [prime_mover_req_secure_transport] => OFF
+    [original_blogid] => 1
+    [enable_db_encryption] => 
+    [temp_folder_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-export-files/1/cadesentJTFKcfcedymmHHUblogid_1/
+    [target_zip_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-export-files/1/cadesentJTFKcfcedymmHHUblogid_1.wprime
+    [wprime_readme_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-export-files/1/cadesentJTFKcfcedymmHHUblogid_1/wprime-readme.txt
+    [peak_memory_usage_log] => Array
+        (
+            [0] => 4606048
+            [1] => 8439856
+            [2] => 4308384
+            [3] => 4307984
+            [4] => 4311784
+        )
+
+    [ongoing_export] => 1
+    [next_method] => generateUserMetaKeysToAdjust
+    [current_method] => generateExportFootprintConfig
+    [mayberandomizedbprefix] => 1
+    [randomizedbprefixstring] => tgrx6tv_
+    [completed_target_dump_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-export-files/1/cadesentJTFKcfcedymmHHUblogid_1/1.sql
+    [tbl_specific_collations] => Array
+        (
+            [0] => utf8mb4_unicode_520_ci
+        )
+
+    [total_media_files] => 243
+    [media_export] => 1
+    [encrypted_media] => 
+    [wprime_media_files_count] => 243
+    [export_system_footprint] => Array
+        (
+            [plugins] => Array
+                (
+                    [prime-mover/prime-mover.php] => 2.1.1
+                    [custom-css-js/custom-css-js.php] => 3.51.1
+                    [olympus-google-fonts/olympus-google-fonts.php] => 3.9.9
+                    [prime-mover-pro/prime-mover.php] => 2.1.1
+                )
+
+            [stylesheet] => Array
+                (
+                    [Divi] => 4.27.4
+                )
+
+            [template] => Array
+                (
+                    [Divi] => 4.27.4
+                )
+
+            [using_child_theme] => no
+            [footprint_blog_id] => 1
+            [site_url] => cade-sent-me.local
+            [wp_root] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/
+            [db_prefix] => tgrx6tv_
+            [scheme] => http://
+            [upload_information_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads
+            [upload_information_url] => http://cade-sent-me.local/wp-content/uploads
+            [prime_mover_plugin_version] => 2.1.1
+            [exported_db_tables] => Array
+                (
+                    [0] => tgrx6tv_commentmeta
+                    [1] => tgrx6tv_comments
+                    [2] => tgrx6tv_e_events
+                    [3] => tgrx6tv_links
+                    [4] => tgrx6tv_options
+                    [5] => tgrx6tv_postmeta
+                    [6] => tgrx6tv_posts
+                    [7] => tgrx6tv_term_relationships
+                    [8] => tgrx6tv_term_taxonomy
+                    [9] => tgrx6tv_termmeta
+                    [10] => tgrx6tv_terms
+                )
+
+            [wprime_media_files_count] => 243
+            [site_title] => #CadeSentMe | The memorial website for Cade Shadowens
+            [tbl_specific_collations] => Array
+                (
+                    [0] => utf8mb4_unicode_520_ci
+                )
+
+            [source_content_url] => http://cade-sent-me.local/wp-content
+            [source_content_dir] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content
+        )
+
+    [usermeta_keys_export_adjust] => Array
+        (
+            [wp_capabilities] => tgrx6tv_capabilities
+            [wp_dashboard_quick_press_last_post_id] => tgrx6tv_dashboard_quick_press_last_post_id
+            [wp_elementor_connect_common_data] => tgrx6tv_elementor_connect_common_data
+            [wp_persisted_preferences] => tgrx6tv_persisted_preferences
+            [wp_user_level] => tgrx6tv_user_level
+            [wp_user-settings] => tgrx6tv_user-settings
+            [wp_user-settings-time] => tgrx6tv_user-settings-time
+        )
+
+)
+
+2025-11-24 19:46:21 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:21 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:21 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:21 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Exporting users.. );
+2025-11-24 19:46:21 => Logged import event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverUsers::doCleanOffRet method: Done user export executing prime_mover_after_user_export hook.
+2025-11-24 19:46:21 => Logged import event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverUsers::doCleanOffRet method: Done user export, exiting method.
+2025-11-24 19:46:22 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:22 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:22 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:22 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Archiving user export files..);
+2025-11-24 19:46:22 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverExporter::maybeAddUsersExportFileToArchive method: Array
+(
+    [multisite_export_options] => complete_export_mode
+    [prime_mover_export_targetid] => 1
+    [prime_mover_export_type] => single-site-export
+    [export_start_time] => 1764013563.7511
+    [prime_mover_is_super_db_user] => 1
+    [prime_mover_db_dump_size] => 250
+    [prime_mover_req_secure_transport] => OFF
+    [original_blogid] => 1
+    [enable_db_encryption] => 
+    [temp_folder_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-export-files/1/cadesentJTFKcfcedymmHHUblogid_1/
+    [target_zip_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-export-files/1/cadesentJTFKcfcedymmHHUblogid_1.wprime
+    [wprime_readme_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-export-files/1/cadesentJTFKcfcedymmHHUblogid_1/wprime-readme.txt
+    [peak_memory_usage_log] => Array
+        (
+            [0] => 4606048
+            [1] => 8439856
+            [2] => 4308384
+            [3] => 4307984
+            [4] => 4311784
+        )
+
+    [ongoing_export] => 1
+    [next_method] => maybeAddUsersExportFileToArchive
+    [current_method] => exportUsers
+    [mayberandomizedbprefix] => 1
+    [randomizedbprefixstring] => tgrx6tv_
+    [completed_target_dump_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-export-files/1/cadesentJTFKcfcedymmHHUblogid_1/1.sql
+    [tbl_specific_collations] => Array
+        (
+            [0] => utf8mb4_unicode_520_ci
+        )
+
+    [total_media_files] => 243
+    [media_export] => 1
+    [encrypted_media] => 
+    [wprime_media_files_count] => 243
+    [export_system_footprint] => Array
+        (
+            [plugins] => Array
+                (
+                    [prime-mover/prime-mover.php] => 2.1.1
+                    [custom-css-js/custom-css-js.php] => 3.51.1
+                    [olympus-google-fonts/olympus-google-fonts.php] => 3.9.9
+                    [prime-mover-pro/prime-mover.php] => 2.1.1
+                )
+
+            [stylesheet] => Array
+                (
+                    [Divi] => 4.27.4
+                )
+
+            [template] => Array
+                (
+                    [Divi] => 4.27.4
+                )
+
+            [using_child_theme] => no
+            [footprint_blog_id] => 1
+            [site_url] => cade-sent-me.local
+            [wp_root] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/
+            [db_prefix] => tgrx6tv_
+            [scheme] => http://
+            [upload_information_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads
+            [upload_information_url] => http://cade-sent-me.local/wp-content/uploads
+            [prime_mover_plugin_version] => 2.1.1
+            [exported_db_tables] => Array
+                (
+                    [0] => tgrx6tv_commentmeta
+                    [1] => tgrx6tv_comments
+                    [2] => tgrx6tv_e_events
+                    [3] => tgrx6tv_links
+                    [4] => tgrx6tv_options
+                    [5] => tgrx6tv_postmeta
+                    [6] => tgrx6tv_posts
+                    [7] => tgrx6tv_term_relationships
+                    [8] => tgrx6tv_term_taxonomy
+                    [9] => tgrx6tv_termmeta
+                    [10] => tgrx6tv_terms
+                )
+
+            [wprime_media_files_count] => 243
+            [site_title] => #CadeSentMe | The memorial website for Cade Shadowens
+            [tbl_specific_collations] => Array
+                (
+                    [0] => utf8mb4_unicode_520_ci
+                )
+
+            [source_content_url] => http://cade-sent-me.local/wp-content
+            [source_content_dir] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content
+        )
+
+    [usermeta_keys_export_adjust] => Array
+        (
+            [wp_capabilities] => tgrx6tv_capabilities
+            [wp_dashboard_quick_press_last_post_id] => tgrx6tv_dashboard_quick_press_last_post_id
+            [wp_elementor_connect_common_data] => tgrx6tv_elementor_connect_common_data
+            [wp_persisted_preferences] => tgrx6tv_persisted_preferences
+            [wp_user_level] => tgrx6tv_user_level
+            [wp_user-settings] => tgrx6tv_user-settings
+            [wp_user-settings-time] => tgrx6tv_user-settings-time
+        )
+
+    [include_users] => 1
+)
+
+2025-11-24 19:46:23 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:23 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:23 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:23 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, List plugin files: 0% done);
+2025-11-24 19:46:23 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemFunctions::generatePluginFilesList method: PEAK MEMORY USAGE : 4.1181564331055 MiB
+2025-11-24 19:46:24 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:24 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:24 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:24 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, List plugin files: 50% done);
+2025-11-24 19:46:24 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemFunctions::generatePluginFilesList method: PEAK MEMORY USAGE : 4.1174697875977 MiB
+2025-11-24 19:46:25 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: common_progress_processor: Validation success
+2025-11-24 19:46:25 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Tracker count: 4
+2025-11-24 19:46:25 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Tracker progress non-cached request
+2025-11-24 19:46:25 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: getSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5) = List plugin files: 50% done
+2025-11-24 19:46:25 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Getting latest progress: List plugin files: 50% done with process id: f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:25 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:25 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:25 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:25 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Archiving plugin, starting.);
+2025-11-24 19:46:25 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\archiver\PrimeMoverArchiver::addDirectory method: End of file is reach for file list. Closing.
+2025-11-24 19:46:26 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemFunctions::optionallyExportPluginsThemes method: PEAK MEMORY USAGE : 4.1178436279297 MiB
+2025-11-24 19:46:27 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:27 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:27 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:27 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, List theme files: 0% done);
+2025-11-24 19:46:27 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemFunctions::generateThemesFilesList method: PEAK MEMORY USAGE : 4.2593841552734 MiB
+2025-11-24 19:46:29 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:29 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:29 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:29 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Archiving theme, starting.);
+2025-11-24 19:46:31 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\archiver\PrimeMoverArchiver::addDirectory method: End of file is reach for file list. Closing.
+2025-11-24 19:46:31 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemFunctions::maybeExportThemes method: PEAK MEMORY USAGE : 4.1181945800781 MiB
+2025-11-24 19:46:32 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: common_progress_processor: Validation success
+2025-11-24 19:46:32 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Tracker count: 5
+2025-11-24 19:46:32 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Tracker progress non-cached request
+2025-11-24 19:46:32 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: getSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5) = Archiving theme, starting.
+2025-11-24 19:46:32 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Getting latest progress: Archiving theme, starting. with process id: f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:32 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:32 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:32 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:33 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:33 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:33 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:33 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemFunctions::zippedFolder method: PEAK MEMORY USAGE : 4.1019058227539 MiB
+2025-11-24 19:46:34 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:34 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:34 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:34 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Deleting temp folder);
+2025-11-24 19:46:34 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemFunctions::deleteTemporaryFolder method: PEAK MEMORY USAGE : 4.11669921875 MiB
+2025-11-24 19:46:35 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:35 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:35 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:35 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, Generate download URL);
+2025-11-24 19:46:35 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemFunctions::generateDownloadUrl method: PEAK MEMORY USAGE : 4.1343841552734 MiB
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: export_processor_ajax: Validation success
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Export parameters cleared and validated, starting the export.
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::initializeProgressTracker method: Initializing progress tracker
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemFunctions::doPostExportProcessing method: PEAK MEMORY USAGE : 4.1082763671875 MiB
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemChecks::computePerformanceStats method: export successfully completed in 33.387104034424 seconds
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemChecks::computePerformanceStats method: Average peak memory used is 4.4259360177176 MiB
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemChecks::computePerformanceStats method: Maximum peak memory used is 8.0488739013672 MiB
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemChecks::computePerformanceStats method: Actual memory values recorded: 
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemChecks::computePerformanceStats method: Array
+(
+    [0] => 4606048
+    [1] => 8439856
+    [2] => 4308384
+    [3] => 4307984
+    [4] => 4311784
+    [5] => 4318200
+    [6] => 4317480
+    [7] => 4317872
+    [8] => 4466288
+    [9] => 4318240
+    [10] => 4301160
+    [11] => 4316672
+    [12] => 4335216
+    [13] => 4307840
+)
+
+2025-11-24 19:46:37 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\compatibility\PrimeMoverCleanUp::maybeCleanUpFallBackUserMeta method: CLEANING UP FALLBACK USER META ON prime_mover_after_completing_export ACTION HOOK USING user ID: 1.
+2025-11-24 19:46:37 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\compatibility\PrimeMoverCleanUp::maybeCleanUpFallBackUserMeta method: Array
+(
+    [prime_mover_excluded_settings_db] => 
+    [prime_mover_user_enc_key_settings] => 
+    [prime_mover_current_settings] => 1
+    [prime_mover_current_gearbox_packages] => 1
+)
+
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Download URL defined
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::logStopTracking method: Stop tracking requested
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::logStopTracking method: Export result:
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::logStopTracking method: Array
+(
+    [multisite_export_options] => complete_export_mode
+    [prime_mover_export_targetid] => 1
+    [prime_mover_export_type] => single-site-export
+    [export_start_time] => 1764013563.7511
+    [prime_mover_is_super_db_user] => 1
+    [prime_mover_db_dump_size] => 250
+    [prime_mover_req_secure_transport] => OFF
+    [original_blogid] => 1
+    [enable_db_encryption] => 
+    [temp_folder_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-export-files/1/cadesentJTFKcfcedymmHHUblogid_1/
+    [target_zip_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-export-files/1/cadesentJTFKcfcedymmHHUblogid_1.wprime
+    [wprime_readme_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-export-files/1/cadesentJTFKcfcedymmHHUblogid_1/wprime-readme.txt
+    [peak_memory_usage_log] => Array
+        (
+            [0] => 4606048
+            [1] => 8439856
+            [2] => 4308384
+            [3] => 4307984
+            [4] => 4311784
+            [5] => 4318200
+            [6] => 4317480
+            [7] => 4317872
+            [8] => 4466288
+            [9] => 4318240
+            [10] => 4301160
+            [11] => 4316672
+            [12] => 4335216
+            [13] => 4307840
+        )
+
+    [mayberandomizedbprefix] => 1
+    [randomizedbprefixstring] => tgrx6tv_
+    [completed_target_dump_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads/prime-mover-export-files/1/cadesentJTFKcfcedymmHHUblogid_1/1.sql
+    [tbl_specific_collations] => Array
+        (
+            [0] => utf8mb4_unicode_520_ci
+        )
+
+    [total_media_files] => 2201
+    [media_export] => 1
+    [encrypted_media] => 
+    [wprime_media_files_count] => 243
+    [export_system_footprint] => Array
+        (
+            [plugins] => Array
+                (
+                    [prime-mover/prime-mover.php] => 2.1.1
+                    [custom-css-js/custom-css-js.php] => 3.51.1
+                    [olympus-google-fonts/olympus-google-fonts.php] => 3.9.9
+                    [prime-mover-pro/prime-mover.php] => 2.1.1
+                )
+
+            [stylesheet] => Array
+                (
+                    [Divi] => 4.27.4
+                )
+
+            [template] => Array
+                (
+                    [Divi] => 4.27.4
+                )
+
+            [using_child_theme] => no
+            [footprint_blog_id] => 1
+            [site_url] => cade-sent-me.local
+            [wp_root] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/
+            [db_prefix] => tgrx6tv_
+            [scheme] => http://
+            [upload_information_path] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content/uploads
+            [upload_information_url] => http://cade-sent-me.local/wp-content/uploads
+            [prime_mover_plugin_version] => 2.1.1
+            [exported_db_tables] => Array
+                (
+                    [0] => tgrx6tv_commentmeta
+                    [1] => tgrx6tv_comments
+                    [2] => tgrx6tv_e_events
+                    [3] => tgrx6tv_links
+                    [4] => tgrx6tv_options
+                    [5] => tgrx6tv_postmeta
+                    [6] => tgrx6tv_posts
+                    [7] => tgrx6tv_term_relationships
+                    [8] => tgrx6tv_term_taxonomy
+                    [9] => tgrx6tv_termmeta
+                    [10] => tgrx6tv_terms
+                )
+
+            [wprime_media_files_count] => 243
+            [site_title] => #CadeSentMe | The memorial website for Cade Shadowens
+            [tbl_specific_collations] => Array
+                (
+                    [0] => utf8mb4_unicode_520_ci
+                )
+
+            [source_content_url] => http://cade-sent-me.local/wp-content
+            [source_content_dir] => F:/Design Files/WordPress Sites/Cade Sent Me/app/public/wp-content
+        )
+
+    [usermeta_keys_export_adjust] => Array
+        (
+            [wp_capabilities] => tgrx6tv_capabilities
+            [wp_dashboard_quick_press_last_post_id] => tgrx6tv_dashboard_quick_press_last_post_id
+            [wp_elementor_connect_common_data] => tgrx6tv_elementor_connect_common_data
+            [wp_persisted_preferences] => tgrx6tv_persisted_preferences
+            [wp_user_level] => tgrx6tv_user_level
+            [wp_user-settings] => tgrx6tv_user-settings
+            [wp_user-settings-time] => tgrx6tv_user-settings-time
+        )
+
+    [include_users] => 1
+    [original_plugins_count] => 2
+    [plugins_to_list] => Array
+        (
+        )
+
+    [original_themes_count] => 1
+    [themes_to_list] => Array
+        (
+        )
+
+    [wprime_closed] => 1
+    [download_url] => http://cade-sent-me.local/wp-admin/?prime_mover_download_nonce=2ad6276ed3&prime_mover_export_hash=94f37b96e0eead0ab6507cf25c341a4ee8ef3e298e9a8f1f388708eb7b37c859&prime_mover_blogid=1
+    [generated_filename] => cadesentmethememoria_11-24-2025_0746pm_blogid_1.wprime
+    [generated_archive_path] => 1/cadesentJTFKcfcedymmHHUblogid_1.wprime
+)
+
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Saving export result output:
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverSystemProcessors::primeMoverExportProcessor method: Array
+(
+    [status] => 1
+    [download_link] => <a class="button button-primary button-hero" href="http://cade-sent-me.local/wp-admin/?prime_mover_download_nonce=2ad6276ed3&prime_mover_export_hash=94f37b96e0eead0ab6507cf25c341a4ee8ef3e298e9a8f1f388708eb7b37c859&prime_mover_blogid=1">Download package</a>
+    [generated_filename] => cadesentmethememoria_11-24-2025_0746pm_blogid_1.wprime
+    [prime_mover_export_downloaded] => Export completed. <a href="http://cade-sent-me.local/wp-admin/admin.php?page=migration-panel-backup-menu" class="prime-mover-export-directory-path" title="F:\Design Files\WordPress Sites\Cade Sent Me\app\public\wp-content\uploads\prime-mover-export-files\">Package Saved !</a>
+)
+
+2025-11-24 19:46:37 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::updateTrackerProgress method: Update tracker progress: updateSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5, stoptracking);
+2025-11-24 19:46:39 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: common_progress_processor: Validation success
+2025-11-24 19:46:39 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Tracker count: 6
+2025-11-24 19:46:39 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Tracker progress non-cached request
+2025-11-24 19:46:39 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: getSiteOption(f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5) = stoptracking
+2025-11-24 19:46:39 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Getting latest progress: stoptracking with process id: f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:39 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Standard process detected: stoptracking
+2025-11-24 19:46:39 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonProgressProcessor method: Array
+(
+    [export_status] => stoptracking
+    [export_result] => Array
+        (
+            [status] => 1
+            [download_link] => <a class="button button-primary button-hero" href="http://cade-sent-me.local/wp-admin/?prime_mover_download_nonce=2ad6276ed3&prime_mover_export_hash=94f37b96e0eead0ab6507cf25c341a4ee8ef3e298e9a8f1f388708eb7b37c859&prime_mover_blogid=1">Download package</a>
+            [generated_filename] => cadesentmethememoria_11-24-2025_0746pm_blogid_1.wprime
+            [prime_mover_export_downloaded] => Export completed. <a href="http://cade-sent-me.local/wp-admin/admin.php?page=migration-panel-backup-menu" class="prime-mover-export-directory-path" title="F:\Design Files\WordPress Sites\Cade Sent Me\app\public\wp-content\uploads\prime-mover-export-files\">Package Saved !</a>
+            [process_id] => f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+        )
+
+    [download_result] => 
+)
+
+2025-11-24 19:46:40 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: common_shutdown_processor: Validation success
+2025-11-24 19:46:40 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonShutDownProcessor method: Shutdown request fully validated, ready to shutdown export process
+2025-11-24 19:46:40 => Logged import event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteImportId method: Deleted import ID:  f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:40 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteExportId method: Deleted export ID:  f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:40 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteExportResultId method: Deleted export result ID: f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:40 => Logged import event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteImportResultId method: Deleted import result ID:  import_f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:40 => Logged import event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteDownloadResultId method: Deleted download result ID: download_f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:40 => Logged import event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteDownloadSizeId method: Deleted download size ID: download_size_f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:40 => Logged import event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteDownloadTmpFileId method: Deleted download tmp file ID: download_tmp_path_f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:40 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteUploadDropBoxSize method: Deleted dropbox upload size ID: dropboxupload_size_f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:40 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::primeMoverDeleteUploadGdriveSize method: Deleted GDrive upload size ID: gdriveupload_size_f9b62b78a11ab0b7340264e3faa48f4c62f055b6b01e3701033fed3c085dacf5
+2025-11-24 19:46:40 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonShutDownProcessor method: Shutdown request completed, response:
+2025-11-24 19:46:40 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverProgressHandlers::commonShutDownProcessor method: Array
+(
+    [status] => shutdown_processed
+)
+
+2025-11-24 19:46:41 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: download_stream_parameters: Validation success
+2025-11-24 19:46:41 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverDownloadUtilities::streamDownload method: Stream download request received
+2025-11-24 19:46:41 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverDownloadUtilities::validateIfUserIsAuthenticatedByCapability method: Stream download request authenticated using capability check and nonce
+2025-11-24 19:46:41 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\classes\PrimeMoverValidationHandlers::validateInputParameters method: download_authorization_parameters: Validation success
+2025-11-24 19:46:41 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverDownloadUtilities::streamDownloadHelper method: Streaming download now
+2025-11-24 19:46:41 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverDownloadUtilities::maybeAdjustOriginalPath method: Same script root filename, no further calculations needed..
+2025-11-24 19:46:41 => Logged common event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverDownloadUtilities::maybeSymlinkDownload method: Cannot stream using symlink method - LIMITATION : Unable to create symlink to target file.
+2025-11-24 19:46:41 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverDownloadUtilities::renderDownloadHelper method: Rendering download by resumable method.
+2025-11-24 19:46:41 => Logged export event for blog ID 1 from Codexonics\PrimeMoverFramework\utilities\PrimeMoverDownloadUtilities::streamDownloadHelper method: Deleted download path and option
